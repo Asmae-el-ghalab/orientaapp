@@ -14,6 +14,12 @@ object Session {
     fun saveString(c: Context, key: String, value: String) =
         p(c).edit().putString(key, value).apply()
 
+    fun getString(c: Context, key: String, defaultValue: String = ""): String =
+        p(c).getString(key, defaultValue) ?: defaultValue
+
     fun saveSet(c: Context, key: String, value: Set<String>) =
         p(c).edit().putStringSet(key, value).apply()
+
+    fun getSet(c: Context, key: String, defaultValue: Set<String> = emptySet()): Set<String> =
+        p(c).getStringSet(key, defaultValue) ?: defaultValue
 }

@@ -33,7 +33,10 @@ class LoginActivity : AppCompatActivity() {
         }
 
         findViewById<TextView>(R.id.tvSignUp).setOnClickListener {
-            Toast.makeText(this, "Inscription", Toast.LENGTH_SHORT).show()
+            startActivity(
+                Intent(this, RegisterActivity::class.java)
+                    .putExtra(Session.EXTRA_GO_QUESTIONNAIRE, intent.getBooleanExtra(Session.EXTRA_GO_QUESTIONNAIRE, false))
+            )
         }
 
         findViewById<View>(R.id.btnLogin).setOnClickListener { login() }

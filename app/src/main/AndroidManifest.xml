@@ -11,6 +11,9 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Orienta">
+        <activity
+            android:name=".ResultsActivity"
+            android:exported="false" />
 
         <!-- Premier écran au lancement -->
         <activity
@@ -38,6 +41,13 @@
         <activity android:name=".Questionnaire1Activity" android:exported="false" />
         <activity android:name=".Questionnaire2Activity" android:exported="false" />
         <activity android:name=".Questionnaire3Activity" android:exported="false" />
+        <activity android:name=".ExploreActivity" android:exported="false" />
+        <activity android:name=".CommunityActivity" android:exported="false" />
+        <activity android:name=".ProfileActivity" android:exported="false" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

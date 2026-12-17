@@ -78,7 +78,15 @@ class Questionnaire3Activity : AppCompatActivity() {
 
             // Prochain écran : Résultats personnalisés
             // startActivity(Intent(this, ResultsActivity::class.java))
-            Toast.makeText(this, "Profil enregistré", Toast.LENGTH_SHORT).show()
+            Toast.makeText(
+                this,
+                "Profil enregistré",
+                Toast.LENGTH_SHORT
+            ).show()
+
+            startActivity(
+                Intent(this, ResultsActivity::class.java)
+            )
         }
     }
 
